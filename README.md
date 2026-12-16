@@ -35,3 +35,13 @@ Repo **Settings → Pages → Build and deployment → Deploy from a branch → 
 - Output / publish directory: `dist`
 
 `amplify.yml` already sets these for AWS Amplify.
+
+## Custom domain: venkahomeloans.com
+The site's canonical URL is set to `https://venkahomeloans.com/`.
+
+1. Buy `venkahomeloans.com` from any registrar (Route 53, Namecheap, GoDaddy, Cloudflare and so on).
+2. In the AWS Amplify console, open the **mlo** app → **Hosting → Custom domains → Add domain**, enter `venkahomeloans.com`, and map both the root and `www` to the `main` branch.
+3. If the domain is in Route 53, Amplify sets up DNS for you. With another registrar, add the CNAME records Amplify shows (one for SSL verification, one for the site) at your registrar.
+4. Wait for Amplify to show the domain as **Available**. This can take up to 24–48 hours while DNS and the SSL certificate finish.
+
+The domain name has to follow your company's marketing rules. Get Ensure Home Loans compliance to approve it before you launch.
