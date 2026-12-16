@@ -17,8 +17,6 @@ Search `index.html` for these and replace them:
 | Placeholder | Replace with |
 |---|---|
 | `[YOUR-NMLS-ID]` (3 places) | Your individual NMLS number |
-| `(XXX) XXX-XXXX` and `tel:+1XXXXXXXXXX` | Your phone number |
-| `you@example.com` | Your work email |
 | `[LIST YOUR LICENSED STATES]` | States you are licensed in |
 | `YOUR_FORM_ID` | Your Formspree form ID (free at formspree.io) so leads reach your inbox |
 
