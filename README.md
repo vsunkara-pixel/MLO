@@ -9,10 +9,11 @@ A one-page, mobile-friendly website for a Philadelphia mortgage loan officer wit
 - Mortgage payment calculator
 - About section
 - Lead capture form (Formspree)
+- `preapproval.html`: 6-step pre-approval intake form (contact, loan goal, property, income, assets and credit, review). It sends to Formspree and deliberately does not ask for SSN, date of birth or account numbers. Collect those through Ensure's secure loan application.
 - Footer with NMLS IDs, NMLS Consumer Access link, Equal Housing Opportunity and disclosures
 
 ## Before going live: fill in the placeholders
-Search `index.html` for these and replace them:
+Search `index.html` and `preapproval.html` for these and replace them:
 
 | Placeholder | Replace with |
 |---|---|
