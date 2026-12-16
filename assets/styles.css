@@ -189,4 +189,10 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy-3);
   .pa-page .nav .btn{padding:8px 12px;font-size:.85rem}
 }
 
+/* states */
+.states{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.states li{display:flex;align-items:center;gap:10px;background:var(--tint);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-weight:600;color:var(--ink);font-size:.92rem}
+.states abbr{text-decoration:none;background:var(--navy);color:var(--gold);font-weight:800;font-size:.8rem;border-radius:6px;padding:3px 7px;min-width:34px;text-align:center}
+.states a{color:inherit}
+
 [hidden]{display:none !important}

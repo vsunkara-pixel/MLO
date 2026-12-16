@@ -1,11 +1,12 @@
 # Venka Reddy Sunkara – Mortgage Loan Officer Website
 
-A one-page, mobile-friendly website for a Philadelphia mortgage loan officer with Ensure Home Loans. Plain HTML, CSS and JavaScript, no build step.
+A one-page, mobile-friendly website for a mortgage loan officer with Ensure Home Loans. Plain HTML, CSS and JavaScript, no build step.
 
 ## What's on the page
 - Hero with call-to-action and quick contact card
 - Loan programs: Conventional, FHA, VA, Jumbo, DSCR, Bank Statement, Non-QM, Construction / Hard Money / Commercial
-- First-time buyer section: Philly First Home, PHFA, Turn the Key
+- First-time buyer section: general down payment assistance options
+- States section: Ensure Home Loans' 29 licensed states
 - Mortgage payment calculator
 - About section
 - Lead capture form (Formspree)
