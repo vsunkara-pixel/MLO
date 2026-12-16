@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Pre-Approved | Venka Reddy Sunkara | Ensure Home Loans</title>
+  <meta name="description" content="Start your mortgage pre-approval with Venka Reddy Sunkara, NMLS #2616296. Takes about 1 minute. No hard credit pull to start.">
+  <link rel="canonical" href="https://venkahomeloans.com/preapproval.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="pa-page">
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">VS</span>
+      <span class="brand-text"><strong>Venka Reddy Sunkara</strong><small>Mortgage Loan Officer</small></span>
+    </a>
+    <a href="tel:+14846366268" class="btn btn-navy btn-sm">&#9742; (484) 636-6268</a>
+  </div>
+</header>
+
+<main class="section pa-section">
+  <div class="wrap pa-wrap">
+    <div class="pa-intro">
+      <p class="eyebrow dark">Pre-Approval Application</p>
+      <h1 class="section-title">Let's get you pre-approved</h1>
+      <p class="section-sub">3 quick steps, about 1 minute. This does <strong>not</strong> pull your credit. I'll review your answers and reach out within one business day with next steps.</p>
+    </div>
+
+    <ol class="pa-progress" aria-label="Progress">
+      <li class="active">Your goal</li><li>Your finances</li><li>Contact</li>
+    </ol>
+
+    <form id="pa-form" class="lead-form pa-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New pre-approval request">
+      <input type="hidden" name="form" value="pre-approval">
+
+      <!-- STEP 1 -->
+      <fieldset class="pa-step active" data-step="1">
+        <legend>What are you looking to do?</legend>
+        <div class="row">
+          <label>Loan purpose
+            <select name="loan_purpose" required><option value="">Select</option><option>Buy a home</option><option>Buy an investment property</option><option>Refinance</option><option>Cash-out refinance</option></select>
+          </label>
+          <label>Timeline
+            <select name="timeline" required><option value="">Select</option><option>Within 30 days</option><option>1 to 3 months</option><option>3 to 6 months</option><option>Just exploring</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label><span class="lbl-purchase">Estimated price</span><span class="lbl-refi" hidden>Estimated home value</span>
+            <input type="number" name="price" id="pa-price" required min="0" step="any" inputmode="numeric" placeholder="350000">
+          </label>
+          <label><span class="lbl-purchase">Down payment</span><span class="lbl-refi" hidden>Current loan balance</span>
+            <input type="number" name="down_payment" id="pa-down" required min="0" step="any" inputmode="numeric" placeholder="12250">
+          </label>
+        </div>
+        <p class="pa-hint" id="pa-ltv" aria-live="polite"></p>
+      </fieldset>
+
+      <!-- STEP 2 -->
+      <fieldset class="pa-step" data-step="2">
+        <legend>A little about your finances</legend>
+        <div class="row">
+          <label>Estimated credit score
+            <select name="credit_score" required><option value="">Select</option><option>740+</option><option>680 to 739</option><option>620 to 679</option><option>580 to 619</option><option>Below 580</option><option>Not sure</option></select>
+          </label>
+          <label>Employment
+            <select name="employment_type" required><option value="">Select</option><option>W-2 employee</option><option>Self-employed / 1099</option><option>Retired</option><option>Other</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label>Gross annual income<input type="number" name="annual_income" required min="0" step="any" inputmode="numeric" placeholder="85000"></label>
+          <label>Anything that applies? (optional)
+            <select name="situation"><option value="">None</option><option>First-time homebuyer</option><option>Veteran / military</option><option>First-time buyer and veteran</option></select>
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- STEP 3 -->
+      <fieldset class="pa-step" data-step="3">
+        <legend>Where should I send your options?</legend>
+        <div class="row">
+          <label>First name<input name="first_name" required autocomplete="given-name"></label>
+          <label>Last name<input name="last_name" required autocomplete="family-name"></label>
+        </div>
+        <div class="row">
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Phone<input type="tel" name="phone" required autocomplete="tel"></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" required> I agree that Venka Reddy Sunkara and Ensure Home Loans may contact me by phone, text or email about my request. Message and data rates may apply. This is not a loan application or credit check, and consent is not a condition of any loan.</label>
+      </fieldset>
+
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+      <p class="pa-error" id="pa-error" role="alert"></p>
+      <div class="pa-nav">
+        <button type="button" class="btn btn-ghost-dark" id="pa-back" hidden>Back</button>
+        <button type="button" class="btn btn-gold" id="pa-next">Next</button>
+        <button type="submit" class="btn btn-gold" id="pa-submit" hidden>Get My Pre-Approval</button>
+      </div>
+      <p class="form-status" id="pa-status" role="status"></p>
+    </form>
+
+    <div class="pa-done" id="pa-done" hidden>
+      <div class="num">&#10003;</div>
+      <h2 class="section-title">Thanks! Your information is in.</h2>
+      <p class="section-sub">I'll review it and contact you within one business day. Have these ready to speed things up: two recent pay stubs, two years of W-2s or tax returns, and two months of bank statements.</p>
+      <a href="index.html" class="btn btn-navy">Back to Home</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclosure">Venka Reddy Sunkara, Mortgage Loan Officer, NMLS #2616296, licensed in Pennsylvania. Ensure Home Loans, NMLS #1666674. <a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">NMLS Consumer Access</a>. Equal Housing Opportunity.</p>
+    <p class="disclosure">Submitting this form is not a loan application and does not lock a rate. Pre-approval is subject to verification of income, assets and credit, and to underwriting and property approval. Not all applicants will qualify.</p>
+  </div>
+</footer>
+
+<script src="assets/preapproval.js"></script>
+</body>
+</html>
