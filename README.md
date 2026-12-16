@@ -16,7 +16,6 @@ Search `index.html` for these and replace them:
 
 | Placeholder | Replace with |
 |---|---|
-| `[YOUR-NMLS-ID]` (3 places) | Your individual NMLS number |
 | `[YOUR LICENSED STATES]` | States where you hold your own MLO license (the company's 29 states are already listed) |
 | `YOUR_FORM_ID` | Your Formspree form ID (free at formspree.io) so leads reach your inbox |
 
