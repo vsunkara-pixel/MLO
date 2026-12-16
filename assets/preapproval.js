@@ -19,7 +19,6 @@ function show(i) {
   next.hidden = i === steps.length - 1;
   submit.hidden = i !== steps.length - 1;
   errorBox.textContent = '';
-  if (i === steps.length - 1) buildReview();
   current = i;
   form.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -58,24 +57,6 @@ form.loan_purpose.addEventListener('change', updateProperty);
 document.getElementById('pa-price').addEventListener('input', updateProperty);
 document.getElementById('pa-down').addEventListener('input', updateProperty);
 
-// Review screen
-const money = new Set(['price', 'down_payment', 'annual_income', 'monthly_debts', 'assets']);
-function buildReview() {
-  const dl = document.getElementById('pa-review');
-  dl.innerHTML = '';
-  steps.slice(0, -1).forEach(step => {
-    step.querySelectorAll('label').forEach(label => {
-      const f = label.querySelector('input, select, textarea');
-      if (!f || !f.name || !f.value) return;
-      const visibleSpan = [...label.querySelectorAll('span')].find(s => !s.hidden);
-      const name = visibleSpan ? visibleSpan.textContent : label.firstChild.textContent.trim();
-      const dt = document.createElement('dt'); dt.textContent = name;
-      const dd = document.createElement('dd'); dd.textContent = money.has(f.name) ? fmt(+f.value) : f.value;
-      const row = document.createElement('div'); row.append(dt, dd); dl.append(row);
-    });
-  });
-}
-
 // Submit to Formspree
 form.addEventListener('submit', async e => {
   e.preventDefault();
@@ -101,3 +82,6 @@ form.addEventListener('submit', async e => {
     statusBox.textContent = 'Something went wrong. Please call (484) 636-6268 or email vr@ensurehomeloans.com.';
   }
 });
+
+// Clear the error once the visitor starts fixing it
+form.addEventListener('input', () => { errorBox.textContent = ''; });

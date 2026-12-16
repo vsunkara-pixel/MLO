@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Get Pre-Approved | Venka Reddy Sunkara | Ensure Home Loans</title>
-  <meta name="description" content="Start your mortgage pre-approval with Venka Reddy Sunkara, NMLS #2616296. Takes about 5 minutes. No hard credit pull to start.">
+  <meta name="description" content="Start your mortgage pre-approval with Venka Reddy Sunkara, NMLS #2616296. Takes about 1 minute. No hard credit pull to start.">
   <link rel="canonical" href="https://venkahomeloans.com/preapproval.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
@@ -26,160 +26,70 @@
     <div class="pa-intro">
       <p class="eyebrow dark">Pre-Approval Application</p>
       <h1 class="section-title">Let's get you pre-approved</h1>
-      <p class="section-sub">About 5 minutes. Starting this does <strong>not</strong> pull your credit. I'll review your answers and reach out within one business day with next steps.</p>
+      <p class="section-sub">3 quick steps, about 1 minute. This does <strong>not</strong> pull your credit. I'll review your answers and reach out within one business day with next steps.</p>
     </div>
 
     <ol class="pa-progress" aria-label="Progress">
-      <li class="active">You</li><li>Loan</li><li>Property</li><li>Income</li><li>Assets &amp; credit</li><li>Review</li>
+      <li class="active">Your goal</li><li>Your finances</li><li>Contact</li>
     </ol>
 
     <form id="pa-form" class="lead-form pa-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
-      <input type="hidden" name="_subject" value="New pre-approval application">
+      <input type="hidden" name="_subject" value="New pre-approval request">
       <input type="hidden" name="form" value="pre-approval">
 
       <!-- STEP 1 -->
       <fieldset class="pa-step active" data-step="1">
-        <legend>About you</legend>
-        <div class="row">
-          <label>First name<input name="first_name" required autocomplete="given-name"></label>
-          <label>Last name<input name="last_name" required autocomplete="family-name"></label>
-        </div>
-        <div class="row">
-          <label>Email<input type="email" name="email" required autocomplete="email"></label>
-          <label>Mobile phone<input type="tel" name="phone" required autocomplete="tel"></label>
-        </div>
-        <div class="row">
-          <label>Current state<input name="current_state" required autocomplete="address-level1" placeholder="PA"></label>
-          <label>Best time to reach you
-            <select name="contact_time"><option>Anytime</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
-          </label>
-        </div>
-        <div class="row">
-          <label>Current housing
-            <select name="housing_status" required><option value="">Select</option><option>Rent</option><option>Own</option><option>Live with family</option><option>Other</option></select>
-          </label>
-          <label>First-time homebuyer?
-            <select name="first_time_buyer" required><option value="">Select</option><option>Yes</option><option>No</option></select>
-          </label>
-        </div>
-        <div class="row">
-          <label>Military service (VA eligible)?
-            <select name="military" required><option value="">Select</option><option>No</option><option>Active duty</option><option>Veteran</option><option>Reserves / National Guard</option><option>Surviving spouse</option></select>
-          </label>
-          <label>Applying with a co-borrower?
-            <select name="co_borrower" required><option value="">Select</option><option>No, just me</option><option>Yes, spouse or partner</option><option>Yes, someone else</option></select>
-          </label>
-        </div>
-      </fieldset>
-
-      <!-- STEP 2 -->
-      <fieldset class="pa-step" data-step="2">
-        <legend>Your loan</legend>
+        <legend>What are you looking to do?</legend>
         <div class="row">
           <label>Loan purpose
-            <select name="loan_purpose" required><option value="">Select</option><option>Purchase</option><option>Refinance (lower rate or payment)</option><option>Cash-out refinance</option><option>Investment property purchase</option></select>
+            <select name="loan_purpose" required><option value="">Select</option><option>Buy a home</option><option>Buy an investment property</option><option>Refinance</option><option>Cash-out refinance</option></select>
           </label>
-          <label>Where are you in the process?
-            <select name="stage" required><option value="">Select</option><option>Just starting to look</option><option>Actively house hunting</option><option>Found a home / making offers</option><option>Under contract</option></select>
-          </label>
-        </div>
-        <div class="row">
-          <label>Timeline to buy or refinance
-            <select name="timeline" required><option value="">Select</option><option>ASAP / within 30 days</option><option>1 to 3 months</option><option>3 to 6 months</option><option>6+ months</option></select>
-          </label>
-          <label>Working with a real estate agent?
-            <select name="has_agent"><option>Not yet</option><option>Yes</option><option>Not needed (refinance)</option></select>
-          </label>
-        </div>
-        <label>Agent name and contact (optional)<input name="agent_info" placeholder="Name, phone or email"></label>
-        <div class="row">
-          <label>Loan types you're interested in (optional)
-            <select name="loan_interest"><option>Not sure, recommend one</option><option>Conventional</option><option>FHA</option><option>VA</option><option>Jumbo</option><option>DSCR (investor)</option><option>Bank statement (self-employed)</option><option>Other Non-QM</option></select>
-          </label>
-          <label>Interested in down payment assistance?
-            <select name="dpa_interest"><option>Yes, tell me what I qualify for</option><option>No</option><option>Not sure</option></select>
-          </label>
-        </div>
-      </fieldset>
-
-      <!-- STEP 3 -->
-      <fieldset class="pa-step" data-step="3">
-        <legend>The property</legend>
-        <div class="row">
-          <label>Property type
-            <select name="property_type" required><option value="">Select</option><option>Single-family home</option><option>Townhouse / rowhome</option><option>Condo</option><option>2-4 unit multifamily</option><option>Manufactured home</option><option>Not sure yet</option></select>
-          </label>
-          <label>How will you use it?
-            <select name="occupancy" required><option value="">Select</option><option>Primary residence</option><option>Second home</option><option>Investment / rental</option></select>
+          <label>Timeline
+            <select name="timeline" required><option value="">Select</option><option>Within 30 days</option><option>1 to 3 months</option><option>3 to 6 months</option><option>Just exploring</option></select>
           </label>
         </div>
         <div class="row">
-          <label>Target city or county<input name="target_location" required placeholder="e.g. Philadelphia, Montgomery County"></label>
-          <label>Property state<input name="property_state" required value="PA"></label>
-        </div>
-        <div class="row">
-          <label><span class="lbl-purchase">Estimated purchase price</span><span class="lbl-refi" hidden>Estimated home value</span>
+          <label><span class="lbl-purchase">Estimated price</span><span class="lbl-refi" hidden>Estimated home value</span>
             <input type="number" name="price" id="pa-price" required min="0" step="any" inputmode="numeric" placeholder="350000">
           </label>
-          <label><span class="lbl-purchase">Planned down payment</span><span class="lbl-refi" hidden>Current loan balance</span>
+          <label><span class="lbl-purchase">Down payment</span><span class="lbl-refi" hidden>Current loan balance</span>
             <input type="number" name="down_payment" id="pa-down" required min="0" step="any" inputmode="numeric" placeholder="12250">
           </label>
         </div>
         <p class="pa-hint" id="pa-ltv" aria-live="polite"></p>
       </fieldset>
 
-      <!-- STEP 4 -->
-      <fieldset class="pa-step" data-step="4">
-        <legend>Income &amp; employment</legend>
-        <div class="row">
-          <label>Employment type
-            <select name="employment_type" required><option value="">Select</option><option>W-2 employee</option><option>Self-employed / business owner</option><option>1099 contractor</option><option>Retired</option><option>Other / not currently employed</option></select>
-          </label>
-          <label>Time in current job or business
-            <select name="employment_length" required><option value="">Select</option><option>Less than 1 year</option><option>1 to 2 years</option><option>2+ years</option></select>
-          </label>
-        </div>
-        <div class="row">
-          <label>Gross annual income (before taxes)<input type="number" name="annual_income" required min="0" step="any" inputmode="numeric" placeholder="85000"></label>
-          <label>Employer or business name (optional)<input name="employer" autocomplete="organization"></label>
-        </div>
-        <div class="row">
-          <label>Other income (optional)<input name="other_income" placeholder="Rental, Social Security, pension, child support..."></label>
-          <label>Monthly debt payments<input type="number" name="monthly_debts" required min="0" step="any" inputmode="numeric" placeholder="Car, student loans, minimum card payments">
-          </label>
-        </div>
-        <p class="pa-hint">Self-employed or 1099? Bank statement and other Non-QM loans can use your deposits instead of tax returns.</p>
-      </fieldset>
-
-      <!-- STEP 5 -->
-      <fieldset class="pa-step" data-step="5">
-        <legend>Assets &amp; credit</legend>
+      <!-- STEP 2 -->
+      <fieldset class="pa-step" data-step="2">
+        <legend>A little about your finances</legend>
         <div class="row">
           <label>Estimated credit score
-            <select name="credit_score" required><option value="">Select</option><option>760+ (excellent)</option><option>700 to 759 (very good)</option><option>660 to 699 (good)</option><option>620 to 659 (fair)</option><option>580 to 619</option><option>Below 580</option><option>Not sure</option></select>
+            <select name="credit_score" required><option value="">Select</option><option>740+</option><option>680 to 739</option><option>620 to 679</option><option>580 to 619</option><option>Below 580</option><option>Not sure</option></select>
           </label>
-          <label>Savings for down payment and closing
-            <input type="number" name="assets" required min="0" step="any" inputmode="numeric" placeholder="25000">
+          <label>Employment
+            <select name="employment_type" required><option value="">Select</option><option>W-2 employee</option><option>Self-employed / 1099</option><option>Retired</option><option>Other</option></select>
           </label>
         </div>
         <div class="row">
-          <label>Will any of it be a gift?
-            <select name="gift_funds"><option>No</option><option>Yes</option><option>Maybe</option></select>
-          </label>
-          <label>Bankruptcy, foreclosure or short sale in the last 7 years?
-            <select name="credit_events" required><option value="">Select</option><option>No</option><option>Yes</option><option>Prefer to discuss by phone</option></select>
+          <label>Gross annual income<input type="number" name="annual_income" required min="0" step="any" inputmode="numeric" placeholder="85000"></label>
+          <label>Anything that applies? (optional)
+            <select name="situation"><option value="">None</option><option>First-time homebuyer</option><option>Veteran / military</option><option>First-time buyer and veteran</option></select>
           </label>
         </div>
-        <label>Anything else I should know? (optional)<textarea name="notes" rows="3" placeholder="Questions, special situations, preferred neighborhoods..."></textarea></label>
-        <p class="pa-secure">&#128274; Please don't enter your Social Security number, bank account numbers or date of birth here. I'll collect those securely through the official loan application.</p>
       </fieldset>
 
-      <!-- STEP 6 -->
-      <fieldset class="pa-step" data-step="6">
-        <legend>Review &amp; submit</legend>
-        <dl class="pa-review" id="pa-review"></dl>
-        <label class="consent"><input type="checkbox" name="consent_contact" required> I agree that Venka Reddy Sunkara and Ensure Home Loans may contact me by phone, text or email about my inquiry. Message and data rates may apply. Consent is not a condition of any loan.</label>
-        <label class="consent"><input type="checkbox" name="consent_accuracy" required> I confirm the information above is accurate to the best of my knowledge. I understand this is not a loan application, does not authorize a credit check, and is not a commitment to lend.</label>
+      <!-- STEP 3 -->
+      <fieldset class="pa-step" data-step="3">
+        <legend>Where should I send your options?</legend>
+        <div class="row">
+          <label>First name<input name="first_name" required autocomplete="given-name"></label>
+          <label>Last name<input name="last_name" required autocomplete="family-name"></label>
+        </div>
+        <div class="row">
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Phone<input type="tel" name="phone" required autocomplete="tel"></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" required> I agree that Venka Reddy Sunkara and Ensure Home Loans may contact me by phone, text or email about my request. Message and data rates may apply. This is not a loan application or credit check, and consent is not a condition of any loan.</label>
       </fieldset>
 
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
@@ -187,7 +97,7 @@
       <div class="pa-nav">
         <button type="button" class="btn btn-ghost-dark" id="pa-back" hidden>Back</button>
         <button type="button" class="btn btn-gold" id="pa-next">Next</button>
-        <button type="submit" class="btn btn-gold" id="pa-submit" hidden>Submit Application</button>
+        <button type="submit" class="btn btn-gold" id="pa-submit" hidden>Get My Pre-Approval</button>
       </div>
       <p class="form-status" id="pa-status" role="status"></p>
     </form>
