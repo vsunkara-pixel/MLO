@@ -19,7 +19,7 @@ Search `index.html` and `preapproval.html` for these and replace them:
 |---|---|
 | `YOUR_FORM_ID` | Your Formspree form ID (free at formspree.io) so leads reach your inbox |
 
-Add a headshot at `assets/headshot.jpg` (square, at least 600×600). Until then, your initials show instead.
+Headshot: `assets/headshot.jpg` (600×600). Replace it with a new square photo to update.
 
 Have Ensure Home Loans' compliance team review the page before publishing. Most lenders require approval of loan officer marketing.
 
