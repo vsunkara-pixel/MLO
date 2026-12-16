@@ -29,3 +29,11 @@ Open `index.html` in a browser.
 
 ## Publish free with GitHub Pages
 Repo **Settings → Pages → Build and deployment → Deploy from a branch → `main` / root**. The site appears at `https://vsunkara-pixel.github.io/MLO/` within a minute or two. GitHub Pages on a free account requires the repo to be public.
+
+## Deploying on a host with a build step (AWS Amplify, Netlify, Vercel)
+`npm run build` copies the site into `dist/`. Use these settings:
+- Install command: `npm install`
+- Build command: `npm run build`
+- Output / publish directory: `dist`
+
+`amplify.yml` already sets these for AWS Amplify.
