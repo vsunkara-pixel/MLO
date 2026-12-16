@@ -17,7 +17,7 @@ Search `index.html` for these and replace them:
 | Placeholder | Replace with |
 |---|---|
 | `[YOUR-NMLS-ID]` (3 places) | Your individual NMLS number |
-| `[LIST YOUR LICENSED STATES]` | States you are licensed in |
+| `[YOUR LICENSED STATES]` | States where you hold your own MLO license (the company's 29 states are already listed) |
 | `YOUR_FORM_ID` | Your Formspree form ID (free at formspree.io) so leads reach your inbox |
 
 Add a headshot at `assets/headshot.jpg` (square, at least 600×600). Until then, your initials show instead.
